@@ -1,1 +1,43 @@
+# Dataset Summary
 
+## Fuente
+
+Hugging Face
+
+Dataset:
+milistu/AMAZON-Products-2023
+
+## Descripción
+
+Dataset público de productos de Amazon utilizado para tareas
+de clasificación de texto.
+
+## Información general
+
+- Registros totales: 117,243
+- Variable objetivo: main_category
+- Variables seleccionadas:
+  - title
+  - description
+  - main_category
+
+## Calidad inicial de datos
+
+- Valores nulos en title: 0
+- Valores nulos en description: 0
+- Valores nulos en main_category: 24,805
+- Duplicados (title, description, main_category): 1,209
+
+## Categorías principales
+
+- AMAZON FASHION
+- Amazon Home
+- Tools & Home Improvement
+- Automotive
+- Cell Phones & Accessories
+
+## Observaciones
+
+La categoría Automotive contiene aproximadamente 5,980
+registros y será una de las clases utilizadas durante el
+entrenamiento de los modelos.
